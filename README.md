@@ -1,55 +1,22 @@
-# 🧮 Calculadora Web
+## 🧮 Calculadora
+Projeto desenvolvido com foco em lógica e interatividade utilizando JavaScript.
 
-Calculadora interativa com operações matemáticas básicas e suporte ao teclado.
+📌 Sobre o projeto
+Uma calculadora funcional que realiza operações matemáticas básicas, com suporte a teclado e interface intuitiva.
 
----
+## 🚀 Tecnologias utilizadas
+HTML
+CSS
+JS
 
-## 🚀 Funcionalidades
+## 🎯 Objetivo
+Praticar lógica de programação, manipulação do DOM e criação de funcionalidades interativas.
 
-- ✔ Operações básicas (+, −, ×, ÷)  
-- ✔ Suporte a teclado  
-- ✔ Limpar e apagar valores  
-- ✔ Validação de expressões  
+## 📱 Responsividade
+Interface adaptada para diferentes tamanhos de tela, mantendo usabilidade em dispositivos móveis.
 
----
-
-## 🎨 Interface
-
-- Tema escuro moderno  
-- Layout organizado em grid  
-- Design responsivo  
-
----
-
-## 🛠️ Tecnologias
-
-- HTML5  
-- CSS3  
-- JavaScript  
-
----
-
-## 📸 Preview
-
-![Preview](img/preview.png)
-
----
+## 📷 Preview
+<img width="640" height="371" alt="preview do projeto" src="https://github.com/user-attachments/assets/4d32860f-f593-42cb-a2fb-10ed0bb6e95d"/>
 
 ## 🔗 Acesse o projeto
-
-👉 [Ver projeto online](https://allnis.github.io/calculadora/)  
-👉 [Ver código no GitHub](https://github.com/Allnis/calculadora)
-
----
-
-## 📌 Aprendizados
-
-- Manipulação do DOM  
-- Eventos de clique e teclado  
-- Validação de inputs  
-
----
-
-## 👩‍💻 Autora
-
-Feito por **Allanis** 💙
+https://allnis.github.io/calculadora/
